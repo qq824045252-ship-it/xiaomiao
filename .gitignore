@@ -6,9 +6,12 @@ sdkconfig.old
 managed_components/
 flasher_args.json
 flash_args
-*.bin
-*.elf
-*.map
+build/*.bin
+build/*.elf
+build/*.map
+**/build/*.bin
+**/build/*.elf
+**/build/*.map
 *.o
 *.a
 

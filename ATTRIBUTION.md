@@ -23,11 +23,10 @@
 ## 本仓库整理时所做的改动
 
 - 把原本两份独立的工程目录合并为一个仓库：`xueersi-idf-demo` → `firmware/`，`XUEERSI_ESP32_Board-master` → `lvgl-demo/`
-- 移除 Windows 专用工具与脚本：`esptool-windows-amd64/`（含 exe）、`build.bat`、`build.ps1`、`build.py`、`flash.py`、`all.py`（硬编码 `C:\Users\ThinkPad\...` 与 `COM14`）
-- 移除重复文件（`firmware/` 内重复的 `xueersi-xiaomiao.md`、原理图 PDF）与空 `components/lvgl` 目录、空 `sdkconfig.ci`
-- 把文档统一放到 `docs/`，重写根 `README.md`，新增本文件
-- 修正 `lvgl-demo/README.md` 的构建/烧录章节为通用 `idf.py` 命令（原文不适用于当前目录结构）
-- 未改动任何一行 `main.c` / GD32 源码。若需向上游对齐（`ZyoungInc/xueersi-idf` 的 main 分支已新增 ESP-NOW pairing 与 motion_level 模块），请直接从上游拉取。
+- 把通用文档（`xueersi-xiaomiao.md`、`xiaomiao-dev-manual.md`、原理图 PDF、标注图）统一放到 `docs/`，重写根 `README.md`，新增本文件
+- 修正 `lvgl-demo/README.md` 的构建/烧录章节为通用 `idf.py` 命令（原文写死了 Windows 路径），开发手册中的串口号改为 `/dev/ttyUSB0` 示例
+- **未删除任何原始文件**：`esptool-windows-amd64/`（含 `rom/letsgo.bin`）、`lvgl-demo/build.{bat,ps1,py}`、`flash.py`、`all.py` 均随仓库提供（仅对 Linux/macOS 无用，路径需自行改）；`firmware/` 下保留与 `docs/` 重复的 `xueersi-xiaomiao.md` 与原理图，与原快照一致
+- 未改动任何一行 `main.c` / GD32 源码/ sdkconfig。若需向上游对齐（`ZyoungInc/xueersi-idf` 的 main 分支已新增 ESP-NOW pairing 与 motion_level 模块），请直接从上游拉取。
 
 ## 版权与联系
 

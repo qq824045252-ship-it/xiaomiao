@@ -9,6 +9,7 @@
 |------|------|
 | [`firmware/`](firmware/) | ESP-IDF 固件工程（`main/main.c`、`main/CMakeLists.txt`、`sdkconfig.defaults`、`GD32_firmware/` Keil 工程、`go.py` 硬件探查脚本）。硬件与协议资料见 [`firmware/README.md`](firmware/README.md) |
 | [`lvgl-demo/`](lvgl-demo/) | LVGL v9 动画演示工程（`main/main.c`、`components/esp_lvgl_port`），踩坑记录见 [`lvgl-demo/README.md`](lvgl-demo/README.md) |
+| [`esptool-windows-amd64/`](esptool-windows-amd64/) | 原快照里的 Windows 版 esptool 工具（exe ×4、LICENSE/README、`rom/letsgo.bin`）；Linux/macOS 用户可直接 `pip install esptool` |
 | [`docs/`](docs/) | 硬件资料与文档：`xueersi-xiaomiao.md`（引脚/协议笔记）、`xiaomiao-dev-manual.md`（开发手册）、`xueersi-xiaomiao-schematic.pdf`（原理图）、`xiaomiao.png`（标注图） |
 
 ## 硬件概要
