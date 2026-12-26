@@ -1,0 +1,42 @@
+# ESP-IDF build outputs
+build/
+**/build/
+sdkconfig
+sdkconfig.old
+managed_components/
+flasher_args.json
+flash_args
+*.bin
+*.elf
+*.map
+*.o
+*.a
+
+# ESP-IDF / VSCode
+.espressif/
+.vscode/
+.clangd
+compile_commands.json
+
+# GD32 / Keil build outputs (MDK-ARM)
+GD32_firmware/Project/MDK-ARM/object/
+GD32_firmware/Project/MDK-ARM/list/
+GD32_firmware/Project/MDK-ARM/*.log
+*.uvguix.*
+*.uvopt.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
